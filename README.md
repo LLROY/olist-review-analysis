@@ -1,0 +1,1 @@
+![Late orders get bad reviews about 4x as often](chart1_late_vs_ontime.png)
